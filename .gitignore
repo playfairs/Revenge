@@ -1,0 +1,32 @@
+# Rust
+/target/
+Cargo.lock
+**/*.rs.bk
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Direnv
+.direnv/
+
+# Nix
+result/
+result-*
+
+# Logs
+*.log
+
+# Test binaries
+examples/simple_elf
+
+# Backup files
+*.bak
+*.backup

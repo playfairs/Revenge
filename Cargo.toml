@@ -1,0 +1,38 @@
+[package]
+name = "revenge"
+version = "0.1.0"
+edition = "2021"
+description = "Reverse Engineering & Visualization Engine for Native Graph Exploration"
+authors = ["RevEngine Team"]
+license = "MIT"
+
+[dependencies]
+iced = { version = "0.12", features = ["canvas", "tokio"] }
+
+goblin = "0.8"
+
+petgraph = "0.6"
+
+anyhow = "1.0"
+thiserror = "1.0"
+
+tokio = { version = "1.0", features = ["full"] }
+
+memmap2 = "0.9"
+
+uuid = { version = "1.0", features = ["v4"] }
+
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+
+dirs = "5.0"
+
+[profile.dev]
+opt-level = 0
+debug = true
+
+[profile.release]
+opt-level = 3
+debug = false
+lto = true
